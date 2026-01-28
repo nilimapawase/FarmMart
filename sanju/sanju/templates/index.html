@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Crop Price Predictor</title>
+  <script defer src="{{ url_for('static', filename='script.js') }}"></script>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="container">
+  <h1>Crop Price Prediction</h1>
+
+  <label>District:</label>
+  <select id="district"><option>Select</option></select>
+
+  <label>Market:</label>
+  <select id="market" disabled><option>Select</option></select>
+
+  <label>Commodity:</label>
+  <select id="commodity" disabled><option>Select</option></select>
+
+  <label>Variety:</label>
+  <select id="variety" disabled><option>Select</option></select>
+
+  <label>Day:</label>
+  <select id="day"><option>Select</option></select>
+
+  <label>Month:</label>
+  <select id="month"><option>Select</option></select><br>
+
+  <button id="predictBtn">Predict</button>
+  <div id="result"></div>
+  <button id="backtBtn"><a href="http://localhost/FarmMart/FarmerPortal/farmerHomepage.php">Back</a></button>
+</div>
+</body>
+</html>
